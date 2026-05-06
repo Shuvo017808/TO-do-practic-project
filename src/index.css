@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hero: #093C5D;
+  --color-nav:#3B7597;
+}
